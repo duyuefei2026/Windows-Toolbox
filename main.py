@@ -22,9 +22,9 @@ print_welcome()
 
 while True:
     try:
-        print("Please select a language:\n1. Chinese\n2. English\n3. French")
+        print("Please select a language:\n1. Chinese\n2. English")
         language = int(input())
-        if language not in (1, 2, 3):
+        if language not in (1, 2):
             print("\033[91mError: Invalid Input\033[0m")
             time.sleep(1)
             os.system("cls")
@@ -41,10 +41,8 @@ os.system("cls")
 print_welcome()
 if language == 1:
     print("\033[93m\r已选择中文！\033[0m")
-elif language == 2:
-    print("\033[93m\rEnglish selected!\033[0m")
 else:
-    print("\033[93m\rFrançais sélectionné !\033[0m")
+    print("\033[93m\rEnglish selected!\033[0m")
 time.sleep(1)
 os.system("cls")
 
